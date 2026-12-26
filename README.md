@@ -10,60 +10,58 @@
 
 <p align="center"><sub>在求索中凝聚不熄的薪火</sub></p>
 
-<p align="center">独立开发者与创作者，围绕 <strong>AI Agent 工作流</strong>、<strong>本地优先工具</strong> 与 <strong>开源规范实践</strong> 持续构建「夏」系列开源项目。</p>
+<p align="center">独立开发者与创作者，专注于 <strong>AI 协作与开源规范</strong>、<strong>数字创作与品牌设计</strong> 和 <strong>本地优先应用</strong>。</p>
 
 <p align="center">
-  <a href="#关于我">关于我</a> ·
-  <a href="#夏系列项目">夏系列项目</a> ·
-  <a href="#技术栈">技术栈</a> ·
-  <a href="#github-统计">GitHub 统计</a> ·
-  <a href="#标识与声明">标识与声明</a>
+  <a href="#user-content-关于我">关于我</a> ·
+  <a href="#user-content-夏系列项目">夏系列</a> ·
+  <a href="#user-content-技术栈">技术栈</a> ·
+  <a href="#user-content-github-统计">统计</a> ·
+  <a href="#user-content-标识与声明">声明</a>
 </p>
 
 ---
 
 ## 关于我
 
-你好，我是 **夏 Xià**（`@XiaTian-X`）。
+你好，我是 **夏 Xià**（`@XiaTian-X`）。我喜欢做自己用得上、也愿意长期维护的开源工具。「夏」系列就从这些日常问题开始。
 
-这里是我开源项目与实验想法的集合地，目前主要关注三个方向：
-
-- **Agent 协作与工程规范**：探索人与 AI Agent 可控、可追溯的协作协议、开发规范与许可治理，如 [同夏 TóngXià](https://github.com/XiaTian-X/TongXia)、[规夏 GuīXià](https://github.com/XiaTian-X/GuiXia)、[允夏 YǔnXià](https://github.com/XiaTian-X/YunXia)。
-- **本地优先工具与习惯系统**：偏好数据归自己掌控、能长期稳定演进的日常工具与应用，如 [习以成常 DayForge](https://github.com/XiaTian-X/DayForge)、[养夏 YǎngXià](https://github.com/XiaTian-X/YangXia)。
-- **数字创作与品牌资产工作流**：将工程化的版本管理思路引入标志设计、短视频制作与 AI 视觉创作，如 [印夏 YìnXià](https://github.com/XiaTian-X/YinXia)、[梦夏 MèngXià](https://github.com/XiaTian-X/MengXia)、[幕夏 MùXià](https://github.com/XiaTian-X/MuXia)。
+- **写代码时**，AI 写的测试全部通过了，怎么知道它漏掉了哪些错误？
+- **做设计时**，几个月后再看定稿，还能找到最初的草图和每次修改的理由吗？
+- **记录生活时**，能不能用手机打卡、计时，同时把数据留在自己的设备上？
 
 ## 夏系列项目
 
-### AI 协作、规范与许可
+### AI 协作与开源规范
 
-| 项目 | 语言 | 简介 |
-| --- | --- | --- |
-| [同夏 TóngXià](https://github.com/XiaTian-X/TongXia) | Python | 双 AI Agent 结对编程协议（Agent Skill），测试与实现严格轮流、互相评审，规则由脚本强制 |
-| [规夏 GuīXià](https://github.com/XiaTian-X/GuiXia) | Python | 跨项目复用的开发规范、文档模板与创作 Skills |
-| [允夏 YǔnXià](https://github.com/XiaTian-X/YunXia) | Python | 协议全周期管理工具与项目采用 Agent Skill |
+| 项目 | 简介 |
+| --- | --- |
+| [同夏 TóngXià](https://github.com/XiaTian-X/TongXia) | 让一个 AI 会话写代码和测试，另一个独立会话故意引入错误，检验测试能否发现问题 |
+| [规夏 GuīXià](https://github.com/XiaTian-X/GuiXia) | 为项目维护者和 AI Agent 提供可复用的开发规范、文档模板和创作 Skills |
+| [允夏 YǔnXià](https://github.com/XiaTian-X/YunXia) | 管理协议的起草、审阅与发布，帮助项目采用指定版本的协议 |
 
-### 创作与品牌工作流
+### 数字创作与品牌设计
 
-| 项目 | 语言 | 简介 |
-| --- | --- | --- |
-| [印夏 YìnXià](https://github.com/XiaTian-X/YinXia) | Python | 面向设计者与 AI Agent 的本地可追溯标志、图标与封面设计工作流 |
-| [梦夏 MèngXià](https://github.com/XiaTian-X/MengXia) | Rust | 面向个人创作者与小团队的本地优先 AI 短片与生成式资产管理运行时（开发中） |
-| [幕夏 MùXià](https://github.com/XiaTian-X/MuXia) | Python | 系列短视频制作模板，包含实拍版与 Agent 协作的 AI 全流程版 |
+| 项目 | 简介 |
+| --- | --- |
+| [印夏 YìnXià](https://github.com/XiaTian-X/YinXia) | 在本地管理标志、图标和封面，从交付稿追溯到设计需求、历次修改和评审意见 |
+| [梦夏 MèngXià](https://github.com/XiaTian-X/MengXia) | 在本地管理 AI 短片和广告素材，追溯每个镜头的创作过程（开发中） |
+| [幕夏 MùXià](https://github.com/XiaTian-X/MuXia) | 与 AI 分阶段制作视频，从剧本、分镜和拍摄单到剪辑与成片审查（开发预览） |
 
-### 习惯养成与本地优先应用
+### 本地优先应用
 
-| 项目 | 语言 | 简介 |
-| --- | --- | --- |
-| [习以成常 DayForge](https://github.com/XiaTian-X/DayForge) | Kotlin | 本地优先的 Android 习惯与目标管理应用，支持打卡、计数、计时与指标追踪，可将数据同步至家庭服务器或 NAS 上自托管的 FastAPI 服务 |
-| [养夏 YǎngXià](https://github.com/XiaTian-X/YangXia) | TypeScript | 由 AI Agent 驱动的习惯养成系统，覆盖作息、锻炼与饮食 |
+| 项目 | 简介 |
+| --- | --- |
+| [习以成常 DayForge](https://github.com/XiaTian-X/DayForge) | 在 Android 上管理习惯与目标，支持打卡、计数、计时和指标追踪，可同步到家庭服务器或 NAS |
+| [养夏 YǎngXià](https://github.com/XiaTian-X/YangXia) | 与 AI 一起为自己和家人安排作息、锻炼和饮食，按周跟练与复盘 |
 
 ### 配套与关联仓库
 
-| 仓库 | 定位 | 说明 |
-| --- | --- | --- |
-| [夏 Xià · Logo 设计仓库](https://github.com/XiaTian-X/xia-logo) | 实际项目 | 由 [印夏 YìnXià](https://github.com/XiaTian-X/YinXia) 管理，收录夏系列各品牌的标志、版本与发布记录 |
-| [养夏计划模板](https://github.com/XiaTian-X/YangXia-templates) | 配套模板 | 配套于 [养夏 YǎngXià](https://github.com/XiaTian-X/YangXia)，提供分年龄与场地的训练计划及全家餐饮模板 |
-| [允夏系列协议 YǔnXià Agreements](https://github.com/XiaTian-X/YunXia-Agreements) | 配套协议 | 配套于 [允夏 YǔnXià](https://github.com/XiaTian-X/YunXia)，维护《允夏宽松许可证》与《允夏品牌标识展示许可证》的正式文本、采用指南与版本历史 |
+| 仓库 | 简介 |
+| --- | --- |
+| [夏 Xià · Logo 设计仓库](https://github.com/XiaTian-X/xia-logo) | 用[印夏](https://github.com/XiaTian-X/YinXia)管理「夏」系列品牌的标志、设计版本和发布记录 |
+| [养夏计划模板](https://github.com/XiaTian-X/YangXia-templates) | 为[养夏](https://github.com/XiaTian-X/YangXia)提供按年龄和场地划分的训练计划及家庭餐饮模板 |
+| [允夏系列协议 YǔnXià Agreements](https://github.com/XiaTian-X/YunXia-Agreements) | 收录[允夏](https://github.com/XiaTian-X/YunXia)系列许可证的正式文本、采用指南和版本历史，涵盖软件许可与品牌标识展示 |
 
 ## 技术栈
 
@@ -92,14 +90,8 @@
 ## GitHub 统计
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=XiaTian-X&show_icons=true&include_all_commits=true&locale=cn&theme=github_dark&title_color=D9531E&icon_color=D9531E&ring_color=D9531E&hide_border=true">
-    <img src="https://github-readme-stats.vercel.app/api?username=XiaTian-X&show_icons=true&include_all_commits=true&locale=cn&theme=default&title_color=D9531E&icon_color=D9531E&ring_color=D9531E&hide_border=true" alt="夏 Xià 的 GitHub 统计" height="175">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=XiaTian-X&layout=compact&locale=cn&theme=github_dark&title_color=D9531E&hide_border=true&langs_count=6">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XiaTian-X&layout=compact&locale=cn&theme=default&title_color=D9531E&hide_border=true&langs_count=6" alt="夏 Xià 的常用语言" height="175">
-  </picture>
+  <img src="./profile/stats.svg" alt="夏 Xià 的 GitHub 统计" width="419">
+  <img src="./profile/top-langs.svg" alt="夏 Xià 的常用语言" width="318">
 </p>
 
 ## 标识与声明
