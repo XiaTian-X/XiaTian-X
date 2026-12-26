@@ -2,7 +2,7 @@ name: 更新个人主页统计
 
 on:
   schedule:
-    - cron: "27 22 * * *"
+    - cron: "27 22 * * 0" # 北京时间每周一 06:27
   workflow_dispatch:
 
 permissions:
