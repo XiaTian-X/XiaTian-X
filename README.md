@@ -30,6 +30,13 @@
 - **做设计时**，几个月后再看定稿，还能找到最初的草图和每次修改的理由吗？
 - **记录生活时**，能不能用手机打卡、计时，同时把数据留在自己的设备上？
 
+<p align="center">
+  <a href="https://x.com/XiaTian__X">X</a> ·
+  <a href="https://www.youtube.com/channel/UCmYpBn28DNKj7M6bdWNO5cg">YouTube</a> ·
+  <a href="https://www.douyin.com/search/65304542531?type=user" title="在抖音搜索此账号">抖音号 65304542531</a> ·
+  <a href="https://space.bilibili.com/501320139">bilibili</a>
+</p>
+
 ## 夏系列项目
 
 ### AI 协作与开源规范
