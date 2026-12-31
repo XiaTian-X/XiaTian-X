@@ -33,8 +33,9 @@
 <p align="center">
   <a href="https://x.com/XiaTian__X">X</a> ·
   <a href="https://www.youtube.com/channel/UCmYpBn28DNKj7M6bdWNO5cg">YouTube</a> ·
-  <a href="https://www.douyin.com/search/65304542531?type=user" title="在抖音搜索此账号">抖音号 65304542531</a> ·
-  <a href="https://space.bilibili.com/501320139">bilibili</a>
+  <a href="https://www.douyin.com/search/65304542531?type=user" title="在抖音搜索此账号">抖音号 65304542531</a><br>
+  <a href="https://space.bilibili.com/501320139">bilibili</a> ·
+  <a href="https://www.xiaohongshu.com/search_result/?keyword=95302469610" title="在小红书搜索此账号">小红书号 95302469610</a>
 </p>
 
 ## 夏系列项目
